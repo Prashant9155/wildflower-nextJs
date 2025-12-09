@@ -1,0 +1,141 @@
+{
+  "terms": {
+    "title": "Terms and Conditions",
+    "sections": [
+      {
+        "subtitle": "Definitions",
+        "text": "These definitions apply throughout the Agreement.",
+        "bullets": [
+          "Company: Refers to Wildflower Labs.",
+          "Client: Any individual or business entity engaging services.",
+          "Services: Includes development, consulting, and related deliverables."
+        ]
+      },
+      {
+        "subtitle": "Obligations of the Client",
+        "text": "The Client agrees to provide necessary information and access, and to make timely payments.",
+        "bullets": [
+          "Information and Access: The Client agrees to provide all necessary information, materials, and access required by Wildflower Labs to perform the services.",
+          "Timely Payments: The Client agrees to make timely payments as per the payment schedule outlined in the Agreement."
+        ]
+      }
+    ]
+  },
+
+  "privacy": {
+    "title": "Privacy Policy",
+    "sections": [
+      {
+        "subtitle": "1. Information We Collect",
+        "text": "We collect personal information that you voluntarily provide to us when you use our Website or services. This information may include, but is not limited to:",
+        "bullets": [
+          "Personal details (e.g., name, email address, contact information)",
+          "Professional information (e.g., resume, portfolio)",
+          "Billing information (e.g., payment details)",
+          "We may also automatically collect certain information through cookies and similar technologies. For more details on our use of cookies, please refer to our Cookies Policy."
+        ]
+      },
+      {
+        "subtitle": "2. How We Use Your Information",
+        "bullets": [
+          "To provide and maintain our services.",
+          "To process payments and send invoices.",
+          "To communicate with you, respond to inquiries, and provide customer support.",
+          "To personalize your experience on our Website.",
+          "To improve our services and develop new features.",
+          "To comply with legal obligations."
+        ]
+      },
+      {
+        "subtitle": "3. Information Sharing and Disclosure",
+        "text": "We may share your personal information with third parties under the following circumstances:",
+        "bullets": [
+          "With your consent.",
+          "To comply with legal obligations.",
+          "To protect and defend our rights and property.",
+          "In connection with a business transaction, such as a merger or acquisition."
+        ]
+      },
+      {
+        "subtitle": "4. Security",
+        "text": "We implement reasonable security measures to protect your personal information from unauthorized access, disclosure, alteration, and destruction. However, no method of transmission over the Internet or electronic storage is 100% secure, and we cannot guarantee absolute security."
+      },
+      {
+        "subtitle": "5. Your Choices",
+        "bullets": [
+          "You have the right to access, correct, or delete your personal information.",
+          "You can also opt out of receiving promotional emails by following the instructions provided in those emails."
+        ]
+      },
+      {
+        "subtitle": "6. Changes to the Privacy Policy",
+        "text": "We reserve the right to update this Privacy Policy to reflect changes in our practices or for other operational, legal, or regulatory reasons. Any changes will be effective immediately upon posting the updated Privacy Policy on our Website."
+      },
+      {
+        "subtitle": "Contact Information",
+        "text": "For any questions or concerns about these Terms and Conditions, please contact us at:",
+        "bullets": [
+          "Indic Lancers",
+          "Indic Arena Private Limited",
+          "Madhepura, Bihar, India",
+          "Email: support@indiclancers.com",
+          "Phone: +91-8709261153"
+        ]
+      }
+    ]
+  },
+
+  "cookie": {
+    "title": "Cookie Policy",
+    "sections": [
+      {
+        "subtitle": "1. Information We Collect",
+        "text": "We collect personal information that you voluntarily provide to us when you use our Website or services. This information may include, but is not limited to:",
+        "bullets": [
+          "Personal details (e.g., name, email address, contact information)",
+          "Professional information (e.g., resume, portfolio)",
+          "Billing information (e.g., payment details)"
+        ]
+      },
+      {
+        "subtitle": "2. How We Use Cookies",
+        "text": "Indic Lancers uses cookies for several purposes:",
+        "bullets": [
+          "Essential Cookies: Necessary for the website to function properly (navigation, access to secure areas).",
+          "Performance Cookies: Help us understand how visitors interact with our site.",
+          "Functionality Cookies: Used to recognize you when you return and remember preferences.",
+          "Analytical Cookies: Help us improve our website by collecting and reporting usage data."
+        ]
+      },
+      {
+        "subtitle": "3. Third-party Cookies",
+        "text": "We may also use various third parties’ cookies to report usage statistics of the Website, deliver advertisements on and through the Website, and so on. These third parties might include analytics, advertising, or social media services."
+      },
+      {
+        "subtitle": "4. Managing Cookies",
+        "text": "You have the right to decide whether to accept or reject cookies. You can set or amend your browser to accept or refuse cookies. If you choose to reject cookies, some functionality of our website may be restricted."
+      },
+      {
+        "subtitle": "5. Changes to the Cookies Policy",
+        "text": "We may update this Cookies Policy from time to time in response to changing legal, technical, or business developments. When updated, we will take appropriate measures to inform you."
+      },
+      {
+        "subtitle": "Contact Information",
+        "text": "For any questions or concerns about these Terms and Conditions, please contact us at:",
+        "bullets": [
+          "Indic Lancers",
+          "Indic Arena Private Limited",
+          "Madhepura, Bihar, India",
+          "Email: support@indiclancers.com",
+          "Phone: +91-8709261153"
+        ]
+      }
+    ]
+  },
+
+  "guides": [
+    { "slug": "privacy", "label": "Privacy" },
+    { "slug": "terms", "label": "Terms" },
+    { "slug": "cookie", "label": "Cookie" }
+  ]
+}
